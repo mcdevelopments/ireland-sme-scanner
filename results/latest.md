@@ -1,6 +1,6 @@
 # 🇮🇪 Ireland SME Website Prospects
 
-**Date:** January 01, 2027  
+**Date:** January 02, 2027  
 **Total prospects:** 0  
 **No website at all:** 0  
 **Poor/free website:** 0  
